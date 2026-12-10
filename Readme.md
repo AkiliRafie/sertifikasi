@@ -2,10 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=YugabyteDB%20Certified%20Journey&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=4%20Badge%20Practitioner%20•%20Distributed%20SQL%20•%20YSQL&descAlignY=58&descSize=16" width="100%" alt="Header"/>
 
-<a href="https://github.com/AkiliRafie">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FF6E42&center=true&vCenter=true&width=620&lines=Belajar+Database+Terdistribusi+🌐;4+Sertifikat+Practitioner+YugabyteDB+🏅;Dari+Konsep+Distributed+SQL+sampai+Query+YSQL+💻" alt="Typing SVG" />
-</a>
-
 <br>
 
 ![Sertifikat](https://img.shields.io/badge/Sertifikat-4-FF6E42?style=for-the-badge&logo=awesomelists&logoColor=white)
